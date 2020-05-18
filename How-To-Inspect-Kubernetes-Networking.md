@@ -4,3 +4,4 @@ To find the cluster IP address of a Kubernetes pod, use the kubectl get pod comm
 
 $>kubectl get pod -o wide
 
+![](https://github.com/airtonGit/wiki-kubernetes/blob/master/temp.png)
